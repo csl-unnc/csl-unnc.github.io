@@ -2,11 +2,11 @@
 
 The official website for Control System Lab at the University of Nottingham Ningbo China.
 
-Built with [Nuxt 3](https://nuxt.com/) and [@markuxt/markuxt](https://github.com/markuxt/markuxt), a Markdown-first academic portal framework.
+Built with [Nuxt 4](https://nuxt.com/) and [@markuxt/markuxt](https://github.com/markuxt/markuxt), a Markdown-first academic portal framework.
 
 ## Tech Stack
 
-- **Framework**: [Nuxt 3](https://nuxt.com/) with TypeScript
+- **Framework**: [Nuxt 4](https://nuxt.com/) with TypeScript
 - **Theme**: [Markuxt](https://github.com/markuxt/markuxt) — provides layouts, pages, components, and content transformers
 - **Content**: [Nuxt Content](https://content.nuxt.com/) v2 for Markdown-based content management
 - **i18n**: [@nuxtjs/i18n](https://i18n.nuxtjs.org/) for English and Simplified Chinese
@@ -95,7 +95,7 @@ Content is managed through Markdown files in `src/`. Each content type has its o
 
 ### Prerequisites
 
-- Node.js 20+
+- Node.js ≥ 24.15 (Nuxt 4.7's minimum on the 24 line)
 - pnpm
 
 ### Setup
@@ -125,6 +125,8 @@ Static files are output to `.output/public/`.
 The site is automatically deployed to GitHub Pages when changes are pushed to the `main` branch via the configured GitHub Actions workflow.
 
 To configure subdirectory deployment, set `NUXT_PUBLIC_BASE_URL` in `.github/workflows/deploy.yml`.
+
+**EdgeOne Pages**: `.github/workflows/edgeone.yml` builds the site here and uploads `.output/public` as a direct upload — to production on every push to `main`, or manually from the Actions tab (where the `environment` input picks the target). It needs the `EDGEONE_API_TOKEN` repository secret (format: the token copied as-is from the EdgeOne Makers console's “API Token” tab — one opaque string, not a `SecretId`/`SecretKey` pair) and takes the project name from the `EDGEONE_PROJECT_NAME` repository variable (default `csl-unnc`).
 
 ## License
 

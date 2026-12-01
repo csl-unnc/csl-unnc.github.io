@@ -1,16 +1,22 @@
 packages:
   - '.'
 
+# All pnpm settings live here (pnpm ≥10.16 reads this file; the `pnpm` field in
+# package.json is no longer read by pnpm 11).
 allowBuilds:
-  '@markuxt/markuxt': true
+  # The layer's own postinstall (nuxt prepare) must not run inside node_modules —
+  # this site runs `nuxt prepare` itself.
+  '@markuxt/markuxt': false
   '@parcel/watcher': true
   better-sqlite3: true
   esbuild: true
   sharp: true
   vue-demi: true
 
-ignoredBuiltDependencies:
-  - '@markuxt/markuxt'
+allowedDeprecatedVersions:
+  glob: '10.5.0'
+  prebuild-install: '7.1.3'
+  unplugin-vue-router: '0.19.2'
 
 minimumReleaseAgeExclude:
-  - '@markuxt/markuxt@0.1.38 || 0.1.39 || 0.1.40'
+  - '@markuxt/markuxt'
