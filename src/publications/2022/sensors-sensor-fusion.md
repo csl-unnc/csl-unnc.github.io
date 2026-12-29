@@ -35,6 +35,7 @@ authors_orcid:
   - 0000-0003-4025-039X
   - 0000-0001-6144-3401
   - 0000-0001-6438-5040
+abstract_screenshot: sensors-sensor-fusion.png
 
 ---
 
