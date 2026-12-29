@@ -17,8 +17,8 @@
   --color-border: #e2e8f0;
 
   /* Typography */
-  --font-display: 'Fraunces', serif;
-  --font-body: 'DM Sans', sans-serif;
+  --font-display: "Fraunces", serif;
+  --font-body: "DM Sans", sans-serif;
 
   /* Spacing */
   --spacing-xs: 0.25rem;

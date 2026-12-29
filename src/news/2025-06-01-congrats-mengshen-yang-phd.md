@@ -7,7 +7,7 @@ tags:
 description: Mengshen Yang successfully obtained the PhD degree in June 2025. Congratulations!
 ---
 
-## Congratulations to Dr. Mengshen Yang!
+## Congratulations to Dr. Mengshen Yang
 
 We are delighted to announce that **Mengshen Yang** successfully obtained the PhD degree in mechanical engineering in June 2025.
 

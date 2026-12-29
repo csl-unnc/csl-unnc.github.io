@@ -3,12 +3,16 @@
   "version": "3.0.0",
   "private": true,
   "type": "module",
+  "packageManager": "pnpm@11.29.1",
   "scripts": {
     "dev": "TMPDIR=/tmp nuxt dev # Set TMPDIR to avoid potential issues with vite build socket https://github.com/nuxt/nuxt/issues/35253",
     "build": "nuxt build",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
-    "postinstall": "nuxt prepare"
+    "postinstall": "nuxt prepare",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
   },
   "dependencies": {
     "@icon-park/vue-next": "^1.4.2",
@@ -22,8 +26,12 @@
     "remark-math": "6.0.0"
   },
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
     "@types/node": "^25.9.2",
+    "eslint": "^10.17.0",
+    "prettier": "^3.10.3",
     "typescript": "^5.9.3",
+    "typescript-eslint": "^8.77.0",
     "vue-tsc": "^3.3.3"
   }
 }
